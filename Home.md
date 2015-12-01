@@ -46,7 +46,7 @@ Apoiando com R$50 você receberá, além do acesso ao EAD, apenas os 3 primeiros
 
 #### R$100
 
-Apoiando com R$100 você receberá, além do acesso ao EAD, ** TODOS os certificados**. Já estamos em 10 e ainda pode aumentar!!!
+Apoiando com R$100 você receberá, além do acesso ao EAD, **TODOS os certificados**. Já estamos em 10 e ainda pode aumentar!!!
 
 ## PRÉ-REQUISITOS:
 
