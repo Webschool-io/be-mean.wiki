@@ -24,7 +24,7 @@
             - findOne
         * Paginação
         * Índices
-- **Aula 04 | 11.11** Vídeo: [Aula 04 - Parte 1](https://www.youtube.com/watch?v=ONzJsNbv15U&index=5&list=PL77JVjKTJT2jyVllJeO3TZV9D5cfSvSjR) [Aula 04 - Parte 2](https://www.youtube.com/watch?v=ozbmQb6SVQk&index=6&list=PL77JVjKTJT2jyVllJeO3TZV9D5cfSvSjR)
+- **Aula 04 | 11.11** Vídeo: [Aula 04 - Parte 1](https://www.youtube.com/watch?v=ONzJsNbv15U&index=5&list=PL77JVjKTJT2jyVllJeO3TZV9D5cfSvSjR)  [   Aula 04 - Parte 2](https://www.youtube.com/watch?v=ozbmQb6SVQk&index=6&list=PL77JVjKTJT2jyVllJeO3TZV9D5cfSvSjR)
     + Módulo MongoDB
         * CRUD
             - update
