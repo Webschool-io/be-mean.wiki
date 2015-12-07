@@ -3,18 +3,18 @@
 Quando você for enviar algum exrcício de qualquer módulo por favor siga os seguintes passos:
 
 1. Crie o repositório específico do módulo. Ex.: be-mean-instagram-mongodb
-2. Crie a solução do exercício localmente nesse repositório, usando sempre o padrão `class-x-resolved-githubuser-nome.md`
-3. Dê um `fork` no repositório dos exercícios, no caso do MongoDB é esse https://github.com/Webschool-io/be-mean-instagram-mongodb-excercises
-4. Vá até a pasta do módulo desejado e **COLE** seu arquivo na pasta `class-x`, onde -x é para ser o número da aula, **não viaje!!!**
+2. Crie a solução do exercício localmente nesse repositório, usando sempre o padrão `class-X-resolved-githubuser-Nome-Completo-Com-Hifens-Nos-Espaços.md`.
+3. Faça um `fork` do repositório oficial, por exemplo o de [Node.js](https://github.com/Webschool-io/be-mean-instagram-nodejs-exercises) e clone esse repositório localmente.
+4. Vá até a pasta da aula desejada e **COLE** seu arquivo nela;
+5. Execute um `git add NOME_DO_SEU_ARQUIVO.md` depois o `git commit -m 'SEU NOME - Node.js - Exercicio X resolvido'` e finalize enviando seu arquivo com `git push origin  master`.
 5. Crie um **Pull Request** enviando **APENAS** o seu arquivo sem modificar mais nada.
-6. Na mensagem do commit/pull request favor seguir o padrão: Nome Completo - Módulo - Exercicio X resolvido
+6. Na mensagem do commit/pull request favor seguir o padrão: Nome Completo - Node.js - Exercicio X resolvido
 7. Levante as mão para o céu e agradeça se acaso tiver ... #brinks
 
-ps: **POR FAVOR PAREM DE MANDAR NA PASTA ERRADA! E É EXERCISES CARALEOOO!**
 
 ## Dica marota
 
-Para você manter seu repositório sempre em dia execute o seguinte comando no seu repositório forkado:
+**Para você manter seu repositório sempre em dia execute o seguinte comando no seu repositório forkado:**
 
 ```
 git remote add upstream url_do_repo_original (adicione somente uma vez)
