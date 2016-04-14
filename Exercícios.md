@@ -26,7 +26,7 @@ Depois de adicionado, todo exercício q você for mandar, faça:
 git fetch upstream
 git merge upstream/master
 git add seu_arquivo.md
-git commit -am "descricao do commit"
+git commit -m "descrição do commit"
 git push origin master
 ```
 
