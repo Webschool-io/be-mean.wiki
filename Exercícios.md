@@ -1,6 +1,6 @@
 
 
-Quando você for enviar algum exrcício de qualquer módulo por favor siga os seguintes passos:
+Quando você for enviar algum exercício de qualquer módulo por favor siga os seguintes passos:
 
 1. Crie o repositório específico do módulo. Ex.: be-mean-instagram-mongodb
 2. Crie a solução do exercício localmente nesse repositório, usando sempre o padrão `class-X-resolved-githubuser-Nome-Completo-Com-Hifens-Nos-Espaços.md`.
