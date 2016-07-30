@@ -76,7 +76,7 @@ O vídeo sai tanto no [Youtube](https://www.youtube.com/playlist?list=PL77JVjKTJ
 
 ### Chat
 
-Além do nosso [Fórum especial apenas para apoiadores](http://aprenda.dagora.net/) também temos um chat onde tiro dúvidas em tempo real durante a aula, para isso usamos o [Rocket.chat](http://be-mean.rocket.chat/).
+Além do nosso [Fórum especial apenas para apoiadores](http://aprenda.dagora.net/) também temos um chat onde tiro dúvidas em tempo real, para isso usamos o [Telegram](https://telegram.me/joinchat/BJ_gtz49o2OSzTU90SKp-A).
 
 ### Grupo no Facebook
 
